@@ -83,7 +83,7 @@ export default function Navbar() {
             <div className="relative h-14 w-14 shrink-0">
               <Image
                 src="/logo.png"
-                alt="Preet Diagnostic Logo"
+                alt="Insta Health Logo"
                 fill
                 priority
                 className="object-contain"
@@ -92,11 +92,11 @@ export default function Navbar() {
 
             <div className="ml-3">
               <h1 className="text-lg font-bold tracking-tight text-slate-900">
-                PREET 
+                INSTA 
               </h1>
 
               <p className="text-xs tracking-[0.15em] uppercase text-slate-500">
-               Diagnostic Lab 
+               Health Lab 
               </p>
             </div>
           </Link>
